@@ -1,0 +1,17 @@
+{
+  "name": "pawprint-workshop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fictional pet-supply store for learning Claude Code skills, subagents and plugins.",
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/server.js",
+    "dev": "node --disable-warning=ExperimentalWarning --watch src/server.js",
+    "test": "node --disable-warning=ExperimentalWarning --test",
+    "set-password": "node --disable-warning=ExperimentalWarning scripts/set-password.js",
+    "backup": "node --disable-warning=ExperimentalWarning scripts/backup.js",
+    "reset": "node --disable-warning=ExperimentalWarning scripts/reset.js",
+    "sale": "node --disable-warning=ExperimentalWarning scripts/sale.js"
+  }
+}

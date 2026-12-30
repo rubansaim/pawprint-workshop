@@ -1,0 +1,28 @@
+{
+  "products": [
+    { "id": "kib-salmon", "name": "Wild Salmon Kibble", "category": "Food", "species": "Dog", "price": 3899, "cost": 2340, "stock": 24, "rating": 4.8, "blurb": "Grain-free recipe with Pacific salmon. 5 kg bag.", "art": "bag", "tint": "#F4A261" },
+    { "id": "tun-tin", "name": "Tuna & Pumpkin Tins", "category": "Food", "species": "Cat", "price": 1850, "cost": 980, "stock": 40, "rating": 4.6, "blurb": "Twelve 85 g tins of gently cooked tuna.", "art": "tin", "tint": "#5AA9A0" },
+    { "id": "rope-tug", "name": "Harbor Rope Tug", "category": "Toys", "species": "Dog", "price": 1299, "cost": 420, "stock": 3, "rating": 4.7, "blurb": "Braided cotton tug rope for strong chewers.", "art": "rope", "tint": "#E76F51" },
+    { "id": "feather-wand", "name": "Feather Flight Wand", "category": "Toys", "species": "Cat", "price": 999, "cost": 310, "stock": 18, "rating": 4.5, "blurb": "Telescopic wand with replaceable feathers.", "art": "wand", "tint": "#8E7DBE" },
+    { "id": "cloud-bed", "name": "Cloudrest Bed", "category": "Comfort", "species": "Dog", "price": 6400, "cost": 4800, "stock": 7, "rating": 4.9, "blurb": "Bolstered memory-foam bed with washable cover.", "art": "bed", "tint": "#457B9D" },
+    { "id": "perch", "name": "Window Perch", "category": "Comfort", "species": "Cat", "price": 3450, "cost": 2280, "stock": 1, "rating": 4.4, "blurb": "Suction-mounted hammock for sunny windows.", "art": "perch", "tint": "#2A9D8F" },
+    { "id": "lead-trail", "name": "Trailhead Leash", "category": "Gear", "species": "Dog", "price": 2400, "cost": 890, "stock": 15, "rating": 4.6, "blurb": "Reflective 2 m leash with padded handle.", "art": "leash", "tint": "#264653" },
+    { "id": "bird-seed", "name": "Orchard Seed Mix", "category": "Food", "species": "Bird", "price": 1125, "cost": 640, "stock": 32, "rating": 4.3, "blurb": "Seed and dried-fruit blend for small parrots.", "art": "bag", "tint": "#E9C46A" }
+  ],
+  "orders": [
+    {
+      "id": "PW-1001", "placedAt": "2026-12-20T15:12:00.000Z", "packedAt": "2026-12-20T17:30:00.000Z", "shippedAt": "2026-12-21T09:05:00.000Z", "deliveredAt": "2026-12-23T14:20:00.000Z",
+      "status": "delivered", "paymentStatus": "paid", "customer": "Sample Customer", "email": "sample@example.com",
+      "address": { "line1": "1 Example Street", "line2": "", "city": "Sampletown", "region": "", "postcode": "00000", "country": "United States" },
+      "carrier": "Sample Post", "trackingNumber": "SAMPLE-1001",
+      "items": [{ "productId": "kib-salmon", "qty": 1, "price": 3899 }], "total": 3899
+    },
+    {
+      "id": "PW-1002", "placedAt": "2026-12-23T09:40:00.000Z", "packedAt": "2026-12-23T13:15:00.000Z", "shippedAt": "2026-12-24T08:50:00.000Z",
+      "status": "shipped", "paymentStatus": "paid", "customer": "Sample Customer", "email": "sample@example.com",
+      "address": { "line1": "1 Example Street", "line2": "", "city": "Sampletown", "region": "", "postcode": "00000", "country": "United States" },
+      "carrier": "Sample Post", "trackingNumber": "SAMPLE-1002",
+      "items": [{ "productId": "rope-tug", "qty": 2, "price": 1299 }], "total": 3197
+    }
+  ]
+}

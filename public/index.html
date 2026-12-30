@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pawprint Supply Co.</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#/shop">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><g fill="currentColor"><ellipse cx="16" cy="22" rx="8" ry="6.5"/><circle cx="6" cy="14" r="3.4"/><circle cx="12" cy="7.5" r="3.4"/><circle cx="20" cy="7.5" r="3.4"/><circle cx="26" cy="14" r="3.4"/></g></svg>
+      <span>Pawprint <em>Supply Co.</em></span>
+    </a>
+    <nav>
+      <a href="#/shop">Shop</a>
+      <a href="#/track">Track order</a>
+      <button id="cart-button" type="button">Cart <b id="cart-count">0</b></button>
+    </nav>
+  </header>
+  <main id="view"></main>
+  <aside id="drawer" class="drawer" aria-label="Your cart" hidden></aside>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>
