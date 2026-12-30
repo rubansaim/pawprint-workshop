@@ -1,0 +1,6 @@
+{
+  "name": "pawprint-desk",
+  "version": "1.0.0",
+  "description": "Pawprint's pricing desk: safe sale checks, an audit that has to prove its findings, and a hold on live price changes.",
+  "author": { "name": "The AI News" }
+}

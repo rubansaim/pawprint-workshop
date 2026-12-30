@@ -1,0 +1,12 @@
+{
+  "name": "pawprint-workshop",
+  "description": "Plugins for the fictional Pawprint shops.",
+  "owner": { "name": "The AI News" },
+  "plugins": [
+    {
+      "name": "pawprint-desk",
+      "source": "./plugins/pawprint-desk",
+      "description": "Safe sale checks, an audit that has to prove its findings, and a hold on live price changes."
+    }
+  ]
+}
