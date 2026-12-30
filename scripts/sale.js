@@ -18,7 +18,9 @@ const table = (plan) =>
 
 const store = createStore({ file: databaseFile() });
 try {
-  if (command === "preview") {
+  if (command === "preview" && percent === undefined) {
+    console.log("No percentage given. Example: npm run sale -- preview 20 rope-tug");
+  } else if (command === "preview") {
     console.log(table(planSale(store, { percent: Number(percent), only })));
     console.log("\nPreview only. Nothing changed.");
   } else if (command === "apply") {
