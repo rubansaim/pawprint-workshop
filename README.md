@@ -3,6 +3,24 @@ A small, fictional pet shop with working code, made for learning Claude Code **s
 
 No dependencies; needs Node 22.13 or newer.
 
+## Try the workshop
+Start Claude Code in this folder. It asks whether you trust the folder first, because the project contains hooks: small scripts that run by themselves. They're in `.claude/skills/price-freeze/scripts/`, `.claude/hooks/` and `plugins/pawprint-desk/hooks/`, and short enough to read.
+
+| Type this | What it shows |
+| :- | :- |
+| `/price-check 20` | A skill with live numbers in it before Claude starts reading |
+| `/sale-preflight 20` | A skill that cancels itself when the shop isn't ready |
+| `/stockroom leash repair kit` | A skill that searches a long list without loading it. Compare it with the version at tag `01-skills` |
+| `/price-freeze` | A guard that exists only after you switch it on |
+| `Use the log-detective agent on logs/shop-2026-12-29.log. What went wrong that day?` | A subagent that reads 24,000 lines so your chat doesn't have to |
+| `/price-audit` | An auditor that must prove each finding, then three voters who don't know its reasoning |
+| `claude --agent tech-lead` | A lead that can't write code, with a builder and a tester. Try: "Build docs/specs/bundles.md" |
+| `claude --plugin-dir plugins/pawprint-desk` | The same tools as a plugin, with a hold on live price changes |
+
+Each chapter is a tag, so you can start where you like: `00-start` (no tools yet), `01-skills`, `01-skills-fixed`, `02-subagents`, `03-packed`, `04-plugin`, `05-starters`.
+
+Not a coder? [`examples/`](examples/) has a starter for seven different jobs.
+
 ## Start
 ```
 npm run set-password    # choose the owner password (10+ characters)
