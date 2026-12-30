@@ -1,0 +1,11 @@
+{
+  "modules": ["./register.js"],
+  "hooks": {
+    "SubagentStop": [
+      {
+        "matcher": "^pawprint-desk:price-auditor$",
+        "hooks": [{ "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/check-citations.mjs\"" }]
+      }
+    ]
+  }
+}

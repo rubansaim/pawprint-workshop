@@ -1,3 +1,6 @@
 node_modules/
 .DS_Store
 /data/
+
+# Eval reports
+plugins/*/evals/results/

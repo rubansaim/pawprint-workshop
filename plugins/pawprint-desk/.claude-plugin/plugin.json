@@ -1,6 +1,24 @@
 {
   "name": "pawprint-desk",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Pawprint's pricing desk: safe sale checks, an audit that has to prove its findings, and a hold on live price changes.",
-  "author": { "name": "The AI News" }
+  "author": {
+    "name": "The AI News"
+  },
+  "userConfig": {
+    "helperModel": {
+      "type": "string",
+      "title": "Helper model",
+      "description": "Model for general helpers that Claude starts without choosing one",
+      "default": "haiku"
+    },
+    "maxAgents": {
+      "type": "number",
+      "title": "Most subagents per session",
+      "description": "Refuse to start more subagents than this in one session",
+      "default": 20,
+      "min": 1,
+      "max": 100
+    }
+  }
 }

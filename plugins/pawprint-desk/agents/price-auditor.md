@@ -4,11 +4,6 @@ description: Audits pricing code against docs/PRICING.md and reports only what i
 model: sonnet
 tools: Read, Grep, Glob, Bash
 color: yellow
-hooks:
-  Stop:
-    - hooks:
-        - type: command
-          command: 'node "${CLAUDE_PROJECT_DIR}/.claude/hooks/check-citations.mjs"'
 ---
 
 You compare the pricing code with `docs/PRICING.md` and `CLAUDE.md`, rule by rule.

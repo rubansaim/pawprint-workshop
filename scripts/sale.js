@@ -1,5 +1,5 @@
 // Plans, applies and ends sales. Runs on this machine only.
-//   npm run sale -- preview 20 [product ids...]
+//   npm run sale -- preview 20 [product ids...] [--json]
 //   npm run sale -- apply 20 [product ids...] [--ends 2027-01-05]
 //   npm run sale -- end
 import { createStore, databaseFile } from "../src/lib/store.js";
@@ -8,7 +8,8 @@ import { applySale, endSale, planSale } from "../src/services/promos.js";
 const args = process.argv.slice(2);
 const flag = args.indexOf("--ends");
 const ends = flag === -1 ? new Date(Date.now() + 7 * 86_400_000).toISOString().slice(0, 10) : args.splice(flag, 2)[1];
-const [command, percent, ...only] = args;
+const json = args.includes("--json");
+const [command, percent, ...only] = args.filter((a) => a !== "--json");
 
 const dollars = (cents) => `${cents < 0 ? "-" : ""}$${(Math.abs(cents) / 100).toFixed(2)}`;
 const table = (plan) =>
@@ -20,6 +21,8 @@ const store = createStore({ file: databaseFile() });
 try {
   if (command === "preview" && percent === undefined) {
     console.log("No percentage given. Example: npm run sale -- preview 20 rope-tug");
+  } else if (command === "preview" && json) {
+    console.log(JSON.stringify(planSale(store, { percent: Number(percent), only })));
   } else if (command === "preview") {
     console.log(table(planSale(store, { percent: Number(percent), only })));
     console.log("\nPreview only. Nothing changed.");
